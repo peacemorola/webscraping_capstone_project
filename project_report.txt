@@ -1,0 +1,35 @@
+
+WEB SCRAPING CAPSTONE PROJECT REPORT
+Generated on: 2026-03-03 16:31:15
+
+Website Scraped:
+https://ukbusinessportal.co.uk/
+
+Categories Selected:
+1. Restaurants
+2. Construction
+3. Real Estate
+
+Data Points Extracted:
+- Business Name
+- Address
+- Phone Number
+- Category
+
+Tools Used:
+- Python
+- Requests
+- BeautifulSoup
+- Pandas
+
+Project Workflow:
+1. Identified target website and categories.
+2. Inspected HTML structure using browser developer tools.
+3. Extracted relevant data fields.
+4. Stored structured data into CSV file.
+
+Compliance Note:
+The script includes user-agent headers and time delays to avoid aggressive scraping.
+Only publicly available data is collected.
+
+End of Report.
